@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "mods": [
     {
       "id": "launcher-test",
@@ -21,6 +21,25 @@
           "path": "README.md",
           "sha256": "89a7bf21300cb126be61c921cd6bd6f7abd109cfe84e65de09a07f8698e63131",
           "url": "packages/launcher_test/README.md"
+        }
+      ]
+    },
+    {
+      "id": "micro-ultimate",
+      "folder": "micro_ultimate",
+      "kind": "camo-library",
+      "name": "Camo Selector: Micro's Ultimate Pack",
+      "version": "1.0.0",
+      "author": "Micro / respective texture creators",
+      "category": "Client-side camos",
+      "license": "Third-party assets; redistribution permission not supplied",
+      "description": "Browse 72 camos in a separate configuration window and assign eight favourites to Create a Class.",
+      "instructions": "Install, then choose Configure. Close IW4x, assign your camos and press Apply. Start IW4x again to select those eight camos in Create a Class. No custom client is required.",
+      "files": [
+        {
+          "path": "library.iwd",
+          "url": "packages/micro_ultimate/micro-camo-library.iwd",
+          "sha256": "8759fabb0ad4c20da087499791a5e0ac212741698abe19558c5f07ee206712b6"
         }
       ]
     }

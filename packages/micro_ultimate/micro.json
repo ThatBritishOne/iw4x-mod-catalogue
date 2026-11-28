@@ -1,0 +1,1029 @@
+{
+  "schema": 1,
+  "kind": "iw4x-camo-library",
+  "id": "micro-ultimate",
+  "name": "Micro's Ultimate IW4x Camo Pack",
+  "author": "Micro / respective texture creators",
+  "configurator": "camo-library-v1",
+  "defaults": {
+    "desert": "micro/bo2/desert",
+    "woodland": "micro/bo2/woodland",
+    "digital": "micro/bo2/digital",
+    "red_urban": "micro/bo2/red_urban",
+    "blue_tiger": "micro/bo2/blue_tiger",
+    "red_tiger": "micro/bo2/red_tiger",
+    "arctic": "micro/bo2/arctic",
+    "orange_fall": "micro/bo2/orange_fall"
+  },
+  "sourceArchiveSha256": "0215353b88d76952a843c6cdae40189d5965f81b6499ab7a9b465acdb8df7f05",
+  "camos": [
+    {
+      "id": "micro/bo2/desert",
+      "name": "Black Ops II / Desert replacement",
+      "group": "Black Ops II",
+      "sourceSlot": "desert",
+      "image": "iw4x_camos/micro/bo2/desert",
+      "preview": "iw4x_camos/micro/bo2/menu_desert",
+      "sha256": {
+        "image": "bddf720284b147f58521422500ba874787f3255d659c9c960a3f68057864609f",
+        "preview": "4941cc118aeb18b4b74219c2c2b1ec7ef4ef5bea6760f5573efce7f695adfc0f",
+        "thumbnail": "88a9d4cb16919d4dc81b6ff7d95c3e38774bfa9cbc964ee3ae1f0bd3b42f0123"
+      },
+      "thumbnail": "previews/micro/bo2/desert.png"
+    },
+    {
+      "id": "micro/bo2/woodland",
+      "name": "Black Ops II / Woodland replacement",
+      "group": "Black Ops II",
+      "sourceSlot": "woodland",
+      "image": "iw4x_camos/micro/bo2/woodland",
+      "preview": "iw4x_camos/micro/bo2/menu_woodland",
+      "sha256": {
+        "image": "1b30aec7db971fdd0e17784b8bcd725a065d51c36304398dcb89ebc4d4861489",
+        "preview": "0b2ce569b61ac2b87d34faff35e1a1ed65a622181238de1612dc43a0d279655a",
+        "thumbnail": "f9a6c050b649b1882b60d2c1480275d1bc3204dfc25ad79e772aa424495e08b3"
+      },
+      "thumbnail": "previews/micro/bo2/woodland.png"
+    },
+    {
+      "id": "micro/bo2/digital",
+      "name": "Black Ops II / Digital replacement",
+      "group": "Black Ops II",
+      "sourceSlot": "digital",
+      "image": "iw4x_camos/micro/bo2/digital",
+      "preview": "iw4x_camos/micro/bo2/menu_digital",
+      "sha256": {
+        "image": "f5207f3e00201f982e7792831b9e804aec19c7f5d969e170fad89bcae67ab3e4",
+        "preview": "12abbc5d87f5edc6ec5c5804853d0afaab09012bed01182b39c97f02f50dd715",
+        "thumbnail": "c8e8c36e31ba23e1795b47168d00cd529177f48a4b4a33d259cd52544e2db33d"
+      },
+      "thumbnail": "previews/micro/bo2/digital.png"
+    },
+    {
+      "id": "micro/bo2/red_urban",
+      "name": "Black Ops II / Urban replacement",
+      "group": "Black Ops II",
+      "sourceSlot": "red_urban",
+      "image": "iw4x_camos/micro/bo2/red_urban",
+      "preview": "iw4x_camos/micro/bo2/menu_red_urban",
+      "sha256": {
+        "image": "c7d151628dd178d7b010c0e034a23a1e69be3e7deb7b784b8a42316d1dd257b0",
+        "preview": "8fa4ec747aa31eebdc717ee2ce5b5ddc0ec16fcb807ea1d7d30587ff43de104c",
+        "thumbnail": "9ba54092fdc0a2629c3b9af67b7efe8f08b3a93798070ccf3b450922dccdbbf3"
+      },
+      "thumbnail": "previews/micro/bo2/red_urban.png"
+    },
+    {
+      "id": "micro/bo2/blue_tiger",
+      "name": "Black Ops II / Blue Tiger replacement",
+      "group": "Black Ops II",
+      "sourceSlot": "blue_tiger",
+      "image": "iw4x_camos/micro/bo2/blue_tiger",
+      "preview": "iw4x_camos/micro/bo2/menu_blue_tiger",
+      "sha256": {
+        "image": "fd200cf97612ab2413644fd3a7f40ccaf0f6f7e0270019d87f000d1069e1944a",
+        "preview": "dba397c50249688f68dc9ef0d6296f777134926751861bf0bfadbcb6d8c4da7b",
+        "thumbnail": "99406709757d40ac49cff03e8d4d3c0b8bb5d00de4361d0be2ab2a86109da114"
+      },
+      "thumbnail": "previews/micro/bo2/blue_tiger.png"
+    },
+    {
+      "id": "micro/bo2/red_tiger",
+      "name": "Black Ops II / Red Tiger replacement",
+      "group": "Black Ops II",
+      "sourceSlot": "red_tiger",
+      "image": "iw4x_camos/micro/bo2/red_tiger",
+      "preview": "iw4x_camos/micro/bo2/menu_red_tiger",
+      "sha256": {
+        "image": "f43c112935eb0cfa6996eb4b60258c5483d7ad35cf05ab10a5af1b35677eda94",
+        "preview": "be76f1b87f4ecaa9207c0e3db2927628b6c63e489eff40cb42c6143f06f3cde5",
+        "thumbnail": "5c98293d77e4a3ba350b6c538b3655e1eee6f0ccea2cec6b7215608a2ea86ae7"
+      },
+      "thumbnail": "previews/micro/bo2/red_tiger.png"
+    },
+    {
+      "id": "micro/bo2/arctic",
+      "name": "Black Ops II / Arctic replacement",
+      "group": "Black Ops II",
+      "sourceSlot": "arctic",
+      "image": "iw4x_camos/micro/bo2/arctic",
+      "preview": "iw4x_camos/micro/bo2/menu_arctic",
+      "sha256": {
+        "image": "acb6b3c59020674bde65aeeab3d31890736a16bb881fe3c4b5d28847f7d29bf4",
+        "preview": "880d0a8a8e142bafa89af4676b9e22e9afba53e056bbce27f48b016d31d6f433",
+        "thumbnail": "6492677745ad0ab4fb389d9a95959057d454db8c857226305c8af89da63555de"
+      },
+      "thumbnail": "previews/micro/bo2/arctic.png"
+    },
+    {
+      "id": "micro/bo2/orange_fall",
+      "name": "Black Ops II / Fall replacement",
+      "group": "Black Ops II",
+      "sourceSlot": "orange_fall",
+      "image": "iw4x_camos/micro/bo2/orange_fall",
+      "preview": "iw4x_camos/micro/bo2/menu_orange_fall",
+      "sha256": {
+        "image": "ffb425f065217ca051c1b75cf819b34143e8271d25d5391fccaba933f90653ac",
+        "preview": "3b5c58cc7927f863e1292714f6f2dd94804dead5b65d610be0190c63bba5d424",
+        "thumbnail": "ecd48f1ded6f35c575558108cb803abf91ab5a53bc91fd7a7b85af35d82e7bff"
+      },
+      "thumbnail": "previews/micro/bo2/orange_fall.png"
+    },
+    {
+      "id": "micro/bo3/desert",
+      "name": "Black Ops III / Desert replacement",
+      "group": "Black Ops III",
+      "sourceSlot": "desert",
+      "image": "iw4x_camos/micro/bo3/desert",
+      "preview": "iw4x_camos/micro/bo3/menu_desert",
+      "sha256": {
+        "image": "9d35cda98b0d835f2545ca394c8705be275f82c599c3aee2cbcb56c1340532bc",
+        "preview": "80244e35fe2beac7ab65cadcf6e3f096bb45d8f4afc595a7d4385240be71cfeb",
+        "thumbnail": "7365f312697884a168c2941550180f1af9324e9ac3c68c447f0449b7e058f910"
+      },
+      "thumbnail": "previews/micro/bo3/desert.png"
+    },
+    {
+      "id": "micro/bo3/woodland",
+      "name": "Black Ops III / Woodland replacement",
+      "group": "Black Ops III",
+      "sourceSlot": "woodland",
+      "image": "iw4x_camos/micro/bo3/woodland",
+      "preview": "iw4x_camos/micro/bo3/menu_woodland",
+      "sha256": {
+        "image": "7d8272cea9e4c49c4c050f7a6898ecef77862b316f722d4c035cbbebf2893300",
+        "preview": "ddc97e5501a54b6a9570a1ed73e48f9448a1ff6eb29162980a9feb8b40756ce1",
+        "thumbnail": "b36eafeeb1ea762ebbe77901c890437e35ac31648add0cc6a077111e42af04d2"
+      },
+      "thumbnail": "previews/micro/bo3/woodland.png"
+    },
+    {
+      "id": "micro/bo3/digital",
+      "name": "Black Ops III / Digital replacement",
+      "group": "Black Ops III",
+      "sourceSlot": "digital",
+      "image": "iw4x_camos/micro/bo3/digital",
+      "preview": "iw4x_camos/micro/bo3/menu_digital",
+      "sha256": {
+        "image": "74bf3250c77a29b5f5b339af26ff0c5068735148cb59e6223d3c4db7131e6889",
+        "preview": "81f850af15e6c64eb018ae88b5d8d9d9a984b68fb804ed9457c46baf89572473",
+        "thumbnail": "d8e58be412470ecbda4cd9ebb031f1199d95ad80b91c13f705858ebcea80cafd"
+      },
+      "thumbnail": "previews/micro/bo3/digital.png"
+    },
+    {
+      "id": "micro/bo3/red_urban",
+      "name": "Black Ops III / Urban replacement",
+      "group": "Black Ops III",
+      "sourceSlot": "red_urban",
+      "image": "iw4x_camos/micro/bo3/red_urban",
+      "preview": "iw4x_camos/micro/bo3/menu_red_urban",
+      "sha256": {
+        "image": "5b3ff5f8176067c1f823958ef73aef04d8c739ce8d22a7ae7b2e443973ebe8f0",
+        "preview": "a5e410410d5bfc890e12db67793ca3866416b3dbbc08bbf65465358f2e6d11e6",
+        "thumbnail": "dcbe7b3189dcb2f26670d3b4b6cc37294f0ffc18e9b1bb2ce10ee1f5aa12906d"
+      },
+      "thumbnail": "previews/micro/bo3/red_urban.png"
+    },
+    {
+      "id": "micro/bo3/blue_tiger",
+      "name": "Black Ops III / Blue Tiger replacement",
+      "group": "Black Ops III",
+      "sourceSlot": "blue_tiger",
+      "image": "iw4x_camos/micro/bo3/blue_tiger",
+      "preview": "iw4x_camos/micro/bo3/menu_blue_tiger",
+      "sha256": {
+        "image": "60c358789afbc28277102a25d9021b215604bddd1d382cb3e5bfb84b9c3e9bdf",
+        "preview": "129b7fa51f818921efd3feb99cfd36ea388c05542546d054f97fd4d35eff6ef4",
+        "thumbnail": "40028664707cac2c95292fd441a662f8d4645d2d03491947f9e96a20087f95d6"
+      },
+      "thumbnail": "previews/micro/bo3/blue_tiger.png"
+    },
+    {
+      "id": "micro/bo3/red_tiger",
+      "name": "Black Ops III / Red Tiger replacement",
+      "group": "Black Ops III",
+      "sourceSlot": "red_tiger",
+      "image": "iw4x_camos/micro/bo3/red_tiger",
+      "preview": "iw4x_camos/micro/bo3/menu_red_tiger",
+      "sha256": {
+        "image": "44b682335f2d78b91986c098f71220088d4d315a2d99c791b93f9d31fc863feb",
+        "preview": "d34c5ea0e8645eabe46a3bca2a53eec2271f252963e8801e7c656a8d0e480ae8",
+        "thumbnail": "6049dc5270e86a6fc69211e1262f4e9c2578ec1c7c8e1fad349b56a25e9901ac"
+      },
+      "thumbnail": "previews/micro/bo3/red_tiger.png"
+    },
+    {
+      "id": "micro/bo3/arctic",
+      "name": "Black Ops III / Arctic replacement",
+      "group": "Black Ops III",
+      "sourceSlot": "arctic",
+      "image": "iw4x_camos/micro/bo3/arctic",
+      "preview": "iw4x_camos/micro/bo3/menu_arctic",
+      "sha256": {
+        "image": "925150a49b8d83738d9563e464ed0507948bb167499856b1af1bf89b6240d9c1",
+        "preview": "e68efb9f169ad4bcf689a852591ba89b6da54a940353a68499e97207a4995e35",
+        "thumbnail": "7c38a548ede7084f381f2fa1a0e4c1ba3a9384f289aa06f83ab75d8b2443329f"
+      },
+      "thumbnail": "previews/micro/bo3/arctic.png"
+    },
+    {
+      "id": "micro/bo3/orange_fall",
+      "name": "Black Ops III / Fall replacement",
+      "group": "Black Ops III",
+      "sourceSlot": "orange_fall",
+      "image": "iw4x_camos/micro/bo3/orange_fall",
+      "preview": "iw4x_camos/micro/bo3/menu_orange_fall",
+      "sha256": {
+        "image": "88a6cfc0a620124892c62c4c90f9774ae46eb8b2a7e14066a8685ec4eae2590c",
+        "preview": "5e6a18a9c310e62e2f0a2cc9983f8ba0dacb95e088079ee284f901964075850c",
+        "thumbnail": "bd9aee067824a8007aaf8b28cccbff7383cef67f7b46508fb40d795b968611f4"
+      },
+      "thumbnail": "previews/micro/bo3/orange_fall.png"
+    },
+    {
+      "id": "micro/cw/desert",
+      "name": "Black Ops Cold War / Desert replacement",
+      "group": "Black Ops Cold War",
+      "sourceSlot": "desert",
+      "image": "iw4x_camos/micro/cw/desert",
+      "preview": "iw4x_camos/micro/cw/menu_desert",
+      "sha256": {
+        "image": "f66c7897c5a3e2156d86d941df1ec7e855f2a15a665c841a7a5da0c8a4743d86",
+        "preview": "0411c267614960fde3d0632b0284915cad7c62105de787361a63d982e8b9e14f",
+        "thumbnail": "83d47268be5459bcc71ffb2bf6ea69a04858f2d7ee43fb439dcc1fd9f462e7b0"
+      },
+      "thumbnail": "previews/micro/cw/desert.png"
+    },
+    {
+      "id": "micro/cw/woodland",
+      "name": "Black Ops Cold War / Woodland replacement",
+      "group": "Black Ops Cold War",
+      "sourceSlot": "woodland",
+      "image": "iw4x_camos/micro/cw/woodland",
+      "preview": "iw4x_camos/micro/cw/menu_woodland",
+      "sha256": {
+        "image": "6374e14146db77fe85aab9214c4ac754a25fd3c456d77acff2538078f11dd01c",
+        "preview": "10175258779f350a0451b05e26ab307b4f999cb8512650e525ceceab8ba61410",
+        "thumbnail": "f7b3082e37485366ce00a3699d2278a06fa0d5259a4697deba022d62f5c2acfb"
+      },
+      "thumbnail": "previews/micro/cw/woodland.png"
+    },
+    {
+      "id": "micro/cw/digital",
+      "name": "Black Ops Cold War / Digital replacement",
+      "group": "Black Ops Cold War",
+      "sourceSlot": "digital",
+      "image": "iw4x_camos/micro/cw/digital",
+      "preview": "iw4x_camos/micro/cw/menu_digital",
+      "sha256": {
+        "image": "ea5928ad35f471478024589663f893614b9d3dfe75b325b158db21203bc44365",
+        "preview": "2246aad88550eb6bbf5ae096e8d21b7d1d371bdaae0659fb5ac62be258e5a80e",
+        "thumbnail": "f1d09bab89abe300fea3d182078634018938ea9d69378498bde0c8f563602e66"
+      },
+      "thumbnail": "previews/micro/cw/digital.png"
+    },
+    {
+      "id": "micro/cw/red_urban",
+      "name": "Black Ops Cold War / Urban replacement",
+      "group": "Black Ops Cold War",
+      "sourceSlot": "red_urban",
+      "image": "iw4x_camos/micro/cw/red_urban",
+      "preview": "iw4x_camos/micro/cw/menu_red_urban",
+      "sha256": {
+        "image": "101068488054e25daf9d8ce62dded58d0e5bb3973e8791cc368565cd76998e4a",
+        "preview": "c4aa923d8672ee787901f41ca410a0b1fb6c8d725b04f65febc06ed6c70f6452",
+        "thumbnail": "584d6834fc84c81c0ee364fd2ee8c06ff3f817f67ee2d67ba3ca244df02f72b2"
+      },
+      "thumbnail": "previews/micro/cw/red_urban.png"
+    },
+    {
+      "id": "micro/cw/blue_tiger",
+      "name": "Black Ops Cold War / Blue Tiger replacement",
+      "group": "Black Ops Cold War",
+      "sourceSlot": "blue_tiger",
+      "image": "iw4x_camos/micro/cw/blue_tiger",
+      "preview": "iw4x_camos/micro/cw/menu_blue_tiger",
+      "sha256": {
+        "image": "3adc3b7027f65d03a8e582572c9dad6d52d7ee55ea100fddd75e3288a86e0870",
+        "preview": "9b641cd61cc76e55429e7291dde295478c72d7f2d394af6a31a7bb00a5f7b311",
+        "thumbnail": "264de186d331ed4d152afdf58e25481a2015a331d5a14bc8acf9828c6d231bab"
+      },
+      "thumbnail": "previews/micro/cw/blue_tiger.png"
+    },
+    {
+      "id": "micro/cw/red_tiger",
+      "name": "Black Ops Cold War / Red Tiger replacement",
+      "group": "Black Ops Cold War",
+      "sourceSlot": "red_tiger",
+      "image": "iw4x_camos/micro/cw/red_tiger",
+      "preview": "iw4x_camos/micro/cw/menu_red_tiger",
+      "sha256": {
+        "image": "9c9f20444aafb2204c3d6bd97149fb7c0824c4f1553a2e29bede757aaf0e79b8",
+        "preview": "39aed81820b00b8e39232db74eed51209b4296006882a48aa2c68e29227f7240",
+        "thumbnail": "878325870ef0eafb6c541a8535e8216117a1a5b5a6b4794580672aac59afaf77"
+      },
+      "thumbnail": "previews/micro/cw/red_tiger.png"
+    },
+    {
+      "id": "micro/cw/arctic",
+      "name": "Black Ops Cold War / Arctic replacement",
+      "group": "Black Ops Cold War",
+      "sourceSlot": "arctic",
+      "image": "iw4x_camos/micro/cw/arctic",
+      "preview": "iw4x_camos/micro/cw/menu_arctic",
+      "sha256": {
+        "image": "651a7d40f2f2360adebdf455f61bd039d98ae74dacf2679a1f73a1c04ee7522e",
+        "preview": "d06a41386bb62daa0e884008e039b48b464464498f785a809befbe0551ecf3b7",
+        "thumbnail": "12e92638bd2ce719f13fae92c1e56181e2ecee2e2c400e1cb90f8c8dfa382ee4"
+      },
+      "thumbnail": "previews/micro/cw/arctic.png"
+    },
+    {
+      "id": "micro/cw/orange_fall",
+      "name": "Black Ops Cold War / Fall replacement",
+      "group": "Black Ops Cold War",
+      "sourceSlot": "orange_fall",
+      "image": "iw4x_camos/micro/cw/orange_fall",
+      "preview": "iw4x_camos/micro/cw/menu_orange_fall",
+      "sha256": {
+        "image": "6df8375da472a487d2681e4bcfc288ecc3c390e2f6faca323d6f0a422d9cbe69",
+        "preview": "6e68f632175e0aeaa14b065774e6735bb0298242f855572975b7d36961a29d69",
+        "thumbnail": "07c71a79b66e019d144fdf21d3c1d28c60f656f4aabe1ba2323646fa951bb5b0"
+      },
+      "thumbnail": "previews/micro/cw/orange_fall.png"
+    },
+    {
+      "id": "micro/ghosts/desert",
+      "name": "Ghosts / Desert replacement",
+      "group": "Ghosts",
+      "sourceSlot": "desert",
+      "image": "iw4x_camos/micro/ghosts/desert",
+      "preview": "iw4x_camos/micro/ghosts/menu_desert",
+      "sha256": {
+        "image": "7d4130285d643ecdfdcfe856dd1903c2246c0e406d69e805df3f32d91722fec7",
+        "preview": "b3cbaf8729ec0b11d7f51f2326f932b4b33bf430443c7986b4a25c4cba588204",
+        "thumbnail": "80843e2b859b6d307028f85d40ea9c5d09b838c422a6ceb362276b98afd0aa18"
+      },
+      "thumbnail": "previews/micro/ghosts/desert.png"
+    },
+    {
+      "id": "micro/ghosts/woodland",
+      "name": "Ghosts / Woodland replacement",
+      "group": "Ghosts",
+      "sourceSlot": "woodland",
+      "image": "iw4x_camos/micro/ghosts/woodland",
+      "preview": "iw4x_camos/micro/ghosts/menu_woodland",
+      "sha256": {
+        "image": "8d895224d80c94b3c89bfd31d062a285a3d9780ebdf06c64f91b084965d4ef06",
+        "preview": "e690a21e9e0fe04b246528433b5114d4409a3e051ffe613219c8a8f8beed62c8",
+        "thumbnail": "2f758143685031d752a79903c0938b43678b00cff95c24a64f3c1bdb579e7dac"
+      },
+      "thumbnail": "previews/micro/ghosts/woodland.png"
+    },
+    {
+      "id": "micro/ghosts/digital",
+      "name": "Ghosts / Digital replacement",
+      "group": "Ghosts",
+      "sourceSlot": "digital",
+      "image": "iw4x_camos/micro/ghosts/digital",
+      "preview": "iw4x_camos/micro/ghosts/menu_digital",
+      "sha256": {
+        "image": "167b95db657d4c310c05c33b33e3fa04ad83ee828198aa308f068b6dedcdf1b8",
+        "preview": "4c5d57d3629b57e48a6c41c3852ac936edc138283063052c58800f7190a41a90",
+        "thumbnail": "467cabbcd0204eae4afe99227b89b47847f0e96a8e97ecd544d0b836852633b1"
+      },
+      "thumbnail": "previews/micro/ghosts/digital.png"
+    },
+    {
+      "id": "micro/ghosts/red_urban",
+      "name": "Ghosts / Urban replacement",
+      "group": "Ghosts",
+      "sourceSlot": "red_urban",
+      "image": "iw4x_camos/micro/ghosts/red_urban",
+      "preview": "iw4x_camos/micro/ghosts/menu_red_urban",
+      "sha256": {
+        "image": "d638f8f656048233a09a240df6876e1e563786771d2a96dc351185eb9fd86856",
+        "preview": "4a0b43171acfa97632670b38c103e9c89ca1e3b71b1cd880bb4db35a1acfb415",
+        "thumbnail": "366b47970845f8e53981f1b47a19a1c5f83d59f811749270ccab22f7054f585b"
+      },
+      "thumbnail": "previews/micro/ghosts/red_urban.png"
+    },
+    {
+      "id": "micro/ghosts/blue_tiger",
+      "name": "Ghosts / Blue Tiger replacement",
+      "group": "Ghosts",
+      "sourceSlot": "blue_tiger",
+      "image": "iw4x_camos/micro/ghosts/blue_tiger",
+      "preview": "iw4x_camos/micro/ghosts/menu_blue_tiger",
+      "sha256": {
+        "image": "1e0fe08fe8a5db743f3480027262fe19edcd7e61dbbe61b52d11539a49133a5b",
+        "preview": "303a2e0e577cc356ffb9d0871fef17708e04c824b0df92923bd5919cabe86073",
+        "thumbnail": "8a481117c1bd2c2ea1eed4fcc93c581e10498200b94922d335de1facb83283e0"
+      },
+      "thumbnail": "previews/micro/ghosts/blue_tiger.png"
+    },
+    {
+      "id": "micro/ghosts/red_tiger",
+      "name": "Ghosts / Red Tiger replacement",
+      "group": "Ghosts",
+      "sourceSlot": "red_tiger",
+      "image": "iw4x_camos/micro/ghosts/red_tiger",
+      "preview": "iw4x_camos/micro/ghosts/menu_red_tiger",
+      "sha256": {
+        "image": "a15668d760d640bb257c0279799a36c88254f052cae0c2e3fd4c01d24101f085",
+        "preview": "eabbecdb1c2a37b37882c0cd33016577fb801079d6be45582a1a4eab7cb00e1a",
+        "thumbnail": "4b5eaf8c9a21da5fad3d9a9f7b0395881a7fe74575087fb0130084e08920580f"
+      },
+      "thumbnail": "previews/micro/ghosts/red_tiger.png"
+    },
+    {
+      "id": "micro/ghosts/arctic",
+      "name": "Ghosts / Arctic replacement",
+      "group": "Ghosts",
+      "sourceSlot": "arctic",
+      "image": "iw4x_camos/micro/ghosts/arctic",
+      "preview": "iw4x_camos/micro/ghosts/menu_arctic",
+      "sha256": {
+        "image": "7dae0e207632cebd48bef017d0fa1a74f06cd251c141c8b510bbcbd79b179d04",
+        "preview": "3ecb536033a3537db90544b6e2f9c5809b62e537c970c06af5b39f296edd46ae",
+        "thumbnail": "d1e56c3a6b756be01d022a2dbb145b770780cdc6c2a4cd674a20cb0278e0c189"
+      },
+      "thumbnail": "previews/micro/ghosts/arctic.png"
+    },
+    {
+      "id": "micro/ghosts/orange_fall",
+      "name": "Ghosts / Fall replacement",
+      "group": "Ghosts",
+      "sourceSlot": "orange_fall",
+      "image": "iw4x_camos/micro/ghosts/orange_fall",
+      "preview": "iw4x_camos/micro/ghosts/menu_orange_fall",
+      "sha256": {
+        "image": "ed8b7cfa3ec9d906f286bae2ce7a7a73b96a85b6c4e213b5833aef28407f9d8c",
+        "preview": "5a21412ba1778a6a48099bddbb7226de3ffa9ee2245cd7f9dc005c7c11e4bbcd",
+        "thumbnail": "77f8d1f52f5204ca88f6269f3dc7b72644f6179b8550a3195ae2d0171c183dd9"
+      },
+      "thumbnail": "previews/micro/ghosts/orange_fall.png"
+    },
+    {
+      "id": "micro/iw/desert",
+      "name": "Infinite Warfare / Desert replacement",
+      "group": "Infinite Warfare",
+      "sourceSlot": "desert",
+      "image": "iw4x_camos/micro/iw/desert",
+      "preview": "iw4x_camos/micro/iw/menu_desert",
+      "sha256": {
+        "image": "579b92dc131d6cc52cbc0a64ddf7800554869c4bcd7cf45d1b2d13cb08031037",
+        "preview": "22a1a7d2485e2883d00ab6a7d62b2b77e0c1b990777c68c32772a4324adb2482",
+        "thumbnail": "5dcd41f2be84e6feaa8e0d8f96a8ab273f371349d7e09f1f59f4bcc57f26b536"
+      },
+      "thumbnail": "previews/micro/iw/desert.png"
+    },
+    {
+      "id": "micro/iw/woodland",
+      "name": "Infinite Warfare / Woodland replacement",
+      "group": "Infinite Warfare",
+      "sourceSlot": "woodland",
+      "image": "iw4x_camos/micro/iw/woodland",
+      "preview": "iw4x_camos/micro/iw/menu_woodland",
+      "sha256": {
+        "image": "46b149e21a2dd3bca607db93b4e2bae95128de17c8bc7ebb9e824d9255d46027",
+        "preview": "713223b131df12d84539fabf6ff084259df7779f3184de6d4ce72ffd6bec9601",
+        "thumbnail": "74e8938e5e78b1722e844a39342bdde1f65c5c0c391b54f8443b57a19ee60bfe"
+      },
+      "thumbnail": "previews/micro/iw/woodland.png"
+    },
+    {
+      "id": "micro/iw/digital",
+      "name": "Infinite Warfare / Digital replacement",
+      "group": "Infinite Warfare",
+      "sourceSlot": "digital",
+      "image": "iw4x_camos/micro/iw/digital",
+      "preview": "iw4x_camos/micro/iw/menu_digital",
+      "sha256": {
+        "image": "145ef4d6241c4ea83bcb70535256ed059fc6aa69f4f7d0246e3e725daf44b4dd",
+        "preview": "fe175faf9b8392450651470009e048dfdf334d592abba7210f20ac17a8afc70f",
+        "thumbnail": "b2c3ab9acc6aeef8b1e65055d4ff7185708e93dd4304445f2813e6763c991d0a"
+      },
+      "thumbnail": "previews/micro/iw/digital.png"
+    },
+    {
+      "id": "micro/iw/red_urban",
+      "name": "Infinite Warfare / Urban replacement",
+      "group": "Infinite Warfare",
+      "sourceSlot": "red_urban",
+      "image": "iw4x_camos/micro/iw/red_urban",
+      "preview": "iw4x_camos/micro/iw/menu_red_urban",
+      "sha256": {
+        "image": "1c89d73e020b42fba4ba6334a4ec7b9a74b7ec8e3cae15223e7b4aea2d55f250",
+        "preview": "0ef7c1a648a971c1e4538943b97e53e0ff863c094e9d34bc59539cadbf47293c",
+        "thumbnail": "7916eff9593ff53236f03306886990be29c15a9895063d7246e967b3e4660762"
+      },
+      "thumbnail": "previews/micro/iw/red_urban.png"
+    },
+    {
+      "id": "micro/iw/blue_tiger",
+      "name": "Infinite Warfare / Blue Tiger replacement",
+      "group": "Infinite Warfare",
+      "sourceSlot": "blue_tiger",
+      "image": "iw4x_camos/micro/iw/blue_tiger",
+      "preview": "iw4x_camos/micro/iw/menu_blue_tiger",
+      "sha256": {
+        "image": "c874a7823db915014b395642b7328828ab6209af6777d933d93fe585da1cf4fa",
+        "preview": "6d410d853d55fc07e272ad98e7bb915ca2059fa3fc931c9314858f2ccbeaa063",
+        "thumbnail": "8e87af58793775c37ed282eca7117e2975fdae612cb4d394b9257ce1611e5da6"
+      },
+      "thumbnail": "previews/micro/iw/blue_tiger.png"
+    },
+    {
+      "id": "micro/iw/red_tiger",
+      "name": "Infinite Warfare / Red Tiger replacement",
+      "group": "Infinite Warfare",
+      "sourceSlot": "red_tiger",
+      "image": "iw4x_camos/micro/iw/red_tiger",
+      "preview": "iw4x_camos/micro/iw/menu_red_tiger",
+      "sha256": {
+        "image": "d19d89c0105614fd89b7040ab864debb58fcd0c9cf666556b86e771da567e7e6",
+        "preview": "e7e7170d79bd36c6e55567e5c2c90f336ded3c7ead3b6c197d05c085c12e1165",
+        "thumbnail": "3221c9bf04ff6a03269b1d2634fe28e5bc0b3f708ca533ffb05c2221918d9971"
+      },
+      "thumbnail": "previews/micro/iw/red_tiger.png"
+    },
+    {
+      "id": "micro/iw/arctic",
+      "name": "Infinite Warfare / Arctic replacement",
+      "group": "Infinite Warfare",
+      "sourceSlot": "arctic",
+      "image": "iw4x_camos/micro/iw/arctic",
+      "preview": "iw4x_camos/micro/iw/menu_arctic",
+      "sha256": {
+        "image": "3bcbff25fb0e9eaf8290e1a32db2158e0fb1c9990d667b60a36d98b4ae9a42d3",
+        "preview": "d0833057b5c681b3c516f396292ca677b3664ef10f99f4fce76baafff61496f8",
+        "thumbnail": "995b6926dddf3b8dd6a3fda294a07df3fcedb7666c326e1444bf353b5e8e9c49"
+      },
+      "thumbnail": "previews/micro/iw/arctic.png"
+    },
+    {
+      "id": "micro/iw/orange_fall",
+      "name": "Infinite Warfare / Fall replacement",
+      "group": "Infinite Warfare",
+      "sourceSlot": "orange_fall",
+      "image": "iw4x_camos/micro/iw/orange_fall",
+      "preview": "iw4x_camos/micro/iw/menu_orange_fall",
+      "sha256": {
+        "image": "09994c48b101d06b6fd6f5f8c4dba110de59f8cddfd526bc8ee54930c27c75d9",
+        "preview": "52bea0f34735a7a4d580667df283756414c831a4ad38c8a307871c877354e489",
+        "thumbnail": "6fec1ce0c83d14ffe7096ae5e36451a3a7a187a736c916eb9303cffecd830e21"
+      },
+      "thumbnail": "previews/micro/iw/orange_fall.png"
+    },
+    {
+      "id": "micro/mw/desert",
+      "name": "Modern Warfare / Desert replacement",
+      "group": "Modern Warfare",
+      "sourceSlot": "desert",
+      "image": "iw4x_camos/micro/mw/desert",
+      "preview": "iw4x_camos/micro/mw/menu_desert",
+      "sha256": {
+        "image": "bf51a41155a438c6f2febd87e212afc0d07442d2085bc29999cf480b861eecca",
+        "preview": "1f15d36c5b7608c33e920c97582732a9295449105ddbe4dbc80b7b46e3eedbc4",
+        "thumbnail": "f756f5335cf4d4a7bc281688740b8bbdf99b799dabadb28da82d89691904debb"
+      },
+      "thumbnail": "previews/micro/mw/desert.png"
+    },
+    {
+      "id": "micro/mw/woodland",
+      "name": "Modern Warfare / Woodland replacement",
+      "group": "Modern Warfare",
+      "sourceSlot": "woodland",
+      "image": "iw4x_camos/micro/mw/woodland",
+      "preview": "iw4x_camos/micro/mw/menu_woodland",
+      "sha256": {
+        "image": "b76a49ea84c82c5d9da7111981d9b6596a37da4928c1e4590f43cfc9d880f667",
+        "preview": "b158c9eff05b0fb4251bb763be5d9053c0c7e18c58d4e743af7b4b29dcb1955d",
+        "thumbnail": "4eaf8966a93c03addce77548ee7012a3395fc2ae3cc5887c691b5d417ed931d7"
+      },
+      "thumbnail": "previews/micro/mw/woodland.png"
+    },
+    {
+      "id": "micro/mw/digital",
+      "name": "Modern Warfare / Digital replacement",
+      "group": "Modern Warfare",
+      "sourceSlot": "digital",
+      "image": "iw4x_camos/micro/mw/digital",
+      "preview": "iw4x_camos/micro/mw/menu_digital",
+      "sha256": {
+        "image": "400aa65a790e66b54511ec6aab41192f1bb37276c09676b7b2a43bfd28ea4f6a",
+        "preview": "4e25f51b655695f61672d13f7ba21f284144b63a1e4fe6fca1c6a255bd8eeb49",
+        "thumbnail": "fb66f8b4a622945dcb6f95483f7165299adf3fdb6a31ab107d7942079fbd2876"
+      },
+      "thumbnail": "previews/micro/mw/digital.png"
+    },
+    {
+      "id": "micro/mw/red_urban",
+      "name": "Modern Warfare / Urban replacement",
+      "group": "Modern Warfare",
+      "sourceSlot": "red_urban",
+      "image": "iw4x_camos/micro/mw/red_urban",
+      "preview": "iw4x_camos/micro/mw/menu_red_urban",
+      "sha256": {
+        "image": "43b58624812f05f578718f7be9f31afd1262f720d9ac72108014745b4bf844d8",
+        "preview": "6dc2be271a97616d3679493c8061b4f043c8d898a6e38b99ff903c8b5a315197",
+        "thumbnail": "46653738fed11c43eb7af471b99d32863175da26789eb5f6eda07b3ad1d125f0"
+      },
+      "thumbnail": "previews/micro/mw/red_urban.png"
+    },
+    {
+      "id": "micro/mw/blue_tiger",
+      "name": "Modern Warfare / Blue Tiger replacement",
+      "group": "Modern Warfare",
+      "sourceSlot": "blue_tiger",
+      "image": "iw4x_camos/micro/mw/blue_tiger",
+      "preview": "iw4x_camos/micro/mw/menu_blue_tiger",
+      "sha256": {
+        "image": "3dfa4281be1614939d8ef56257766573619e02ede56627858342e7af382aff7f",
+        "preview": "fe22f87402feb60bce57172ce8679e803b3667ad8460546bdb51bdecda252c92",
+        "thumbnail": "cda531ceaf48fe2f146dd26550a625204da6879e7507045525606411144a5f42"
+      },
+      "thumbnail": "previews/micro/mw/blue_tiger.png"
+    },
+    {
+      "id": "micro/mw/red_tiger",
+      "name": "Modern Warfare / Red Tiger replacement",
+      "group": "Modern Warfare",
+      "sourceSlot": "red_tiger",
+      "image": "iw4x_camos/micro/mw/red_tiger",
+      "preview": "iw4x_camos/micro/mw/menu_red_tiger",
+      "sha256": {
+        "image": "446d38143d508ed6b3b7bc88848fff31c4df2f4b15fd84cc1ba55708d6f64a12",
+        "preview": "30d0edf5f1ebcb5f3e4e54c51c4cfe6c9bcd5ff8c8a70d9aa23d0f9a5328e916",
+        "thumbnail": "7029e85177b6e83f45e7a388c9bd50df1de262610e0b84feb1839dd410dc2641"
+      },
+      "thumbnail": "previews/micro/mw/red_tiger.png"
+    },
+    {
+      "id": "micro/mw/arctic",
+      "name": "Modern Warfare / Arctic replacement",
+      "group": "Modern Warfare",
+      "sourceSlot": "arctic",
+      "image": "iw4x_camos/micro/mw/arctic",
+      "preview": "iw4x_camos/micro/mw/menu_arctic",
+      "sha256": {
+        "image": "48fd9cf3e14296bea09502c90cd75017c1b0c0cc55cbe401aa4253b53b4388c6",
+        "preview": "da976a037a8eeb3e307e8e87fe938a812c30b0b1ed1e42a727649dcb5d145aeb",
+        "thumbnail": "559939c30eeac672031ea6f788c25c1b7ed8e3bb43c91a152251250ade0d67ea"
+      },
+      "thumbnail": "previews/micro/mw/arctic.png"
+    },
+    {
+      "id": "micro/mw/orange_fall",
+      "name": "Modern Warfare / Fall replacement",
+      "group": "Modern Warfare",
+      "sourceSlot": "orange_fall",
+      "image": "iw4x_camos/micro/mw/orange_fall",
+      "preview": "iw4x_camos/micro/mw/menu_orange_fall",
+      "sha256": {
+        "image": "f1ebeb1fb9b979662b9ae358dfe27338295e8a9ce35aafe27e7ddf6df0bc86dc",
+        "preview": "60eaece51e67fe85a739d2209ef30e7caada43b44540fae848a2a662ca34bcc6",
+        "thumbnail": "facbad4490663309794e05afd3daa5e02a2c5185d9a45a7e77dbec454676f3ba"
+      },
+      "thumbnail": "previews/micro/mw/orange_fall.png"
+    },
+    {
+      "id": "micro/mw3/desert",
+      "name": "Modern Warfare 3 / Desert replacement",
+      "group": "Modern Warfare 3",
+      "sourceSlot": "desert",
+      "image": "iw4x_camos/micro/mw3/desert",
+      "preview": "iw4x_camos/micro/mw3/menu_desert",
+      "sha256": {
+        "image": "1a9f2c51d4a98b52c9ffbb0da032df29867bf2f00db540e66608ec124237198a",
+        "preview": "ddc41246fc76df3df65f91c9bbaf15ec0eb4dbdf9be5cda7d8d584d5c57db1a3",
+        "thumbnail": "d2fc4e5bfa563304d8e4caa025d9b3fc8eb2350106c09534be045c146b0e49e5"
+      },
+      "thumbnail": "previews/micro/mw3/desert.png"
+    },
+    {
+      "id": "micro/mw3/woodland",
+      "name": "Modern Warfare 3 / Woodland replacement",
+      "group": "Modern Warfare 3",
+      "sourceSlot": "woodland",
+      "image": "iw4x_camos/micro/mw3/woodland",
+      "preview": "iw4x_camos/micro/mw3/menu_woodland",
+      "sha256": {
+        "image": "a19ac354a79a955e03ebdecad79950f7a11bc95ff5b5c7c522a8fbf16408856c",
+        "preview": "378c00682beb7f8bb76972c1fb67bf786838ac0ea9501d99f1cac928d776b0c3",
+        "thumbnail": "29a9ee3dbea999eacf8fbbcfc7080c04ed5ef9413087cc90e4dee3658362dc7f"
+      },
+      "thumbnail": "previews/micro/mw3/woodland.png"
+    },
+    {
+      "id": "micro/mw3/digital",
+      "name": "Modern Warfare 3 / Digital replacement",
+      "group": "Modern Warfare 3",
+      "sourceSlot": "digital",
+      "image": "iw4x_camos/micro/mw3/digital",
+      "preview": "iw4x_camos/micro/mw3/menu_digital",
+      "sha256": {
+        "image": "f15e20d324ee8ca30e7b952edfd8e443b4cf9e0658da010b653693e09b3c4e4b",
+        "preview": "461a461d71e8b062de199698f8957389904498be037fb661aae1d899b24b15bc",
+        "thumbnail": "1fa01efde9433233e0ae91c94b90da9c188a8132f09232016c7c8b1053ff1aba"
+      },
+      "thumbnail": "previews/micro/mw3/digital.png"
+    },
+    {
+      "id": "micro/mw3/red_urban",
+      "name": "Modern Warfare 3 / Urban replacement",
+      "group": "Modern Warfare 3",
+      "sourceSlot": "red_urban",
+      "image": "iw4x_camos/micro/mw3/red_urban",
+      "preview": "iw4x_camos/micro/mw3/menu_red_urban",
+      "sha256": {
+        "image": "5353c06cd4cb855fa61a3f85f0dc0820343c2c607dd222baf470e23a580f708f",
+        "preview": "a4ac6c0a7704cc34fd921b1fab18baf448106ad03780d0ef3ebeebe5a531ac1d",
+        "thumbnail": "15f0caaf1c645ced756cba41f1e965770827d888a1af32af9db48d003ddb7c8f"
+      },
+      "thumbnail": "previews/micro/mw3/red_urban.png"
+    },
+    {
+      "id": "micro/mw3/blue_tiger",
+      "name": "Modern Warfare 3 / Blue Tiger replacement",
+      "group": "Modern Warfare 3",
+      "sourceSlot": "blue_tiger",
+      "image": "iw4x_camos/micro/mw3/blue_tiger",
+      "preview": "iw4x_camos/micro/mw3/menu_blue_tiger",
+      "sha256": {
+        "image": "740d1fb63c8f2f0434c830898116f8fc6e8c47c01223fbbbf58fab454435fbc6",
+        "preview": "988e1d9ad101f3e4cc33be54eb54829beb5b5035eecb22e1738d997f05f958b2",
+        "thumbnail": "a506f2ebf62fd130f0686058059b3b4d56cdfdfc0938ed29381aedb0a9a526f1"
+      },
+      "thumbnail": "previews/micro/mw3/blue_tiger.png"
+    },
+    {
+      "id": "micro/mw3/red_tiger",
+      "name": "Modern Warfare 3 / Red Tiger replacement",
+      "group": "Modern Warfare 3",
+      "sourceSlot": "red_tiger",
+      "image": "iw4x_camos/micro/mw3/red_tiger",
+      "preview": "iw4x_camos/micro/mw3/menu_red_tiger",
+      "sha256": {
+        "image": "85adb642d26607fa5f337f24296d6255203ef1e76a4cde926e6e8aea6aee2dc7",
+        "preview": "269f7e61e294e51c3c30335b0cc4d0d7e966b1fc534b41e8dd6281393d88f16b",
+        "thumbnail": "030329bf327dd8570036624f2adae097a15a7b92083cd9cfd31c30453858140f"
+      },
+      "thumbnail": "previews/micro/mw3/red_tiger.png"
+    },
+    {
+      "id": "micro/mw3/arctic",
+      "name": "Modern Warfare 3 / Arctic replacement",
+      "group": "Modern Warfare 3",
+      "sourceSlot": "arctic",
+      "image": "iw4x_camos/micro/mw3/arctic",
+      "preview": "iw4x_camos/micro/mw3/menu_arctic",
+      "sha256": {
+        "image": "3a22bd07d446314bd268fa36b40aee4c2f0d29ca005f0b1406cb848e542d23cc",
+        "preview": "db04e6d5c8b801cbd4080d23dc43a41c20829f4acd188d47b03e07e53b9af749",
+        "thumbnail": "9d1e2577b9c2b95c4fadb5e6ad9f8e34e161dc6a0d70f0acfe55933da0ac5777"
+      },
+      "thumbnail": "previews/micro/mw3/arctic.png"
+    },
+    {
+      "id": "micro/mw3/orange_fall",
+      "name": "Modern Warfare 3 / Fall replacement",
+      "group": "Modern Warfare 3",
+      "sourceSlot": "orange_fall",
+      "image": "iw4x_camos/micro/mw3/orange_fall",
+      "preview": "iw4x_camos/micro/mw3/menu_orange_fall",
+      "sha256": {
+        "image": "62fb8b7759e3913e971578c49d9c337d788005fd99931e557aef31aab62951a8",
+        "preview": "7c35d7af44d502f9c88218df96ca41017fdb809bf05eaf0f0b294aa8e487a9c4",
+        "thumbnail": "c2ba4705f7ec2553172ea32ce1bae2b3a1c32338d38300d4970d4d5984a78ca7"
+      },
+      "thumbnail": "previews/micro/mw3/orange_fall.png"
+    },
+    {
+      "id": "micro/mwr/desert",
+      "name": "Modern Warfare Remastered / Desert replacement",
+      "group": "Modern Warfare Remastered",
+      "sourceSlot": "desert",
+      "image": "iw4x_camos/micro/mwr/desert",
+      "preview": "iw4x_camos/micro/mwr/menu_desert",
+      "sha256": {
+        "image": "aab8722bf27a4acda4e4479c70ca451b94fa97e88601f37e9c125f1c2b2f88fc",
+        "preview": "c00ce5b84374b468127466d8800e2ee1903eae51a63cb1edcde9f92aaf9380f7",
+        "thumbnail": "1da888d6cb0b19692eeb425624456779ce1f4629903547f4618c25ddc15486ad"
+      },
+      "thumbnail": "previews/micro/mwr/desert.png"
+    },
+    {
+      "id": "micro/mwr/woodland",
+      "name": "Modern Warfare Remastered / Woodland replacement",
+      "group": "Modern Warfare Remastered",
+      "sourceSlot": "woodland",
+      "image": "iw4x_camos/micro/mwr/woodland",
+      "preview": "iw4x_camos/micro/mwr/menu_woodland",
+      "sha256": {
+        "image": "31116e793f9b52e17ff0478fe0755ce9a0d647647d90b2f749731497d9637f2a",
+        "preview": "93e42dde9b36595e1e240c49b5996f5d183a7ff301ba65bda57316f219c3a11e",
+        "thumbnail": "45184df13413c3c96b473df0888a54f063310d2d876a021a3a6c65dfeeed22e6"
+      },
+      "thumbnail": "previews/micro/mwr/woodland.png"
+    },
+    {
+      "id": "micro/mwr/digital",
+      "name": "Modern Warfare Remastered / Digital replacement",
+      "group": "Modern Warfare Remastered",
+      "sourceSlot": "digital",
+      "image": "iw4x_camos/micro/mwr/digital",
+      "preview": "iw4x_camos/micro/mwr/menu_digital",
+      "sha256": {
+        "image": "48638bcb624cd0ee7f75f085e137f6699c9cc353a745f2f913d35ed1a4d71ef1",
+        "preview": "c4860825f61b0905a999482d5eeaa74a624244b3e967beebdaf4e58667712706",
+        "thumbnail": "4abf51e1f84e28a1bee5accb15c986e31e50fa28f81c27c287040e455d105045"
+      },
+      "thumbnail": "previews/micro/mwr/digital.png"
+    },
+    {
+      "id": "micro/mwr/red_urban",
+      "name": "Modern Warfare Remastered / Urban replacement",
+      "group": "Modern Warfare Remastered",
+      "sourceSlot": "red_urban",
+      "image": "iw4x_camos/micro/mwr/red_urban",
+      "preview": "iw4x_camos/micro/mwr/menu_red_urban",
+      "sha256": {
+        "image": "869da5dedd7509d9e897c565ad8fe4ff5263868c4ad2a0f101702eb2049ceba9",
+        "preview": "b825178f9b17d93abc21c6ead02efd96e3a671ab2670aca8393627f4716ab3dc",
+        "thumbnail": "4bce7acc506692748ba8d67e6f1d105a4f31b5ada394676911c9203b9c9eb3df"
+      },
+      "thumbnail": "previews/micro/mwr/red_urban.png"
+    },
+    {
+      "id": "micro/mwr/blue_tiger",
+      "name": "Modern Warfare Remastered / Blue Tiger replacement",
+      "group": "Modern Warfare Remastered",
+      "sourceSlot": "blue_tiger",
+      "image": "iw4x_camos/micro/mwr/blue_tiger",
+      "preview": "iw4x_camos/micro/mwr/menu_blue_tiger",
+      "sha256": {
+        "image": "b864ad472109ba55205f105d7e3b9709a93a36fd3c7e0b00b236998d4dcc8261",
+        "preview": "1ba85988a9ddec6a8935f124d2037046088dd933d230bc2584601544c5d2fa14",
+        "thumbnail": "ad0f1cdb0bae2b489f2497fbc5d168ad13abca044a43d34b19b0e30be06f9f4d"
+      },
+      "thumbnail": "previews/micro/mwr/blue_tiger.png"
+    },
+    {
+      "id": "micro/mwr/red_tiger",
+      "name": "Modern Warfare Remastered / Red Tiger replacement",
+      "group": "Modern Warfare Remastered",
+      "sourceSlot": "red_tiger",
+      "image": "iw4x_camos/micro/mwr/red_tiger",
+      "preview": "iw4x_camos/micro/mwr/menu_red_tiger",
+      "sha256": {
+        "image": "485f97f26da2139006d71da5aeb09101210379adfcf3166e656d8693eeae92a3",
+        "preview": "548b0e8fbd31571c3628c34680056094c120f6d86df6f6cc9b503f3b1896dbf9",
+        "thumbnail": "e23a0be1ea3e0e761d08da2a3fe595a88f0e96f1c2a2267c9fed96f5bcb94a99"
+      },
+      "thumbnail": "previews/micro/mwr/red_tiger.png"
+    },
+    {
+      "id": "micro/mwr/arctic",
+      "name": "Modern Warfare Remastered / Arctic replacement",
+      "group": "Modern Warfare Remastered",
+      "sourceSlot": "arctic",
+      "image": "iw4x_camos/micro/mwr/arctic",
+      "preview": "iw4x_camos/micro/mwr/menu_arctic",
+      "sha256": {
+        "image": "9a62f3367e3d768d1859d030009faed951d5d6ca01135355fdd009b83174eceb",
+        "preview": "dc2a307005a4e0f6291300368bf159f190ed897bcd3922e814a695787a813cd8",
+        "thumbnail": "f27a2b443baad064b98493625562260bbf5647c9bf2246a4a8f8be1db035daa9"
+      },
+      "thumbnail": "previews/micro/mwr/arctic.png"
+    },
+    {
+      "id": "micro/mwr/orange_fall",
+      "name": "Modern Warfare Remastered / Fall replacement",
+      "group": "Modern Warfare Remastered",
+      "sourceSlot": "orange_fall",
+      "image": "iw4x_camos/micro/mwr/orange_fall",
+      "preview": "iw4x_camos/micro/mwr/menu_orange_fall",
+      "sha256": {
+        "image": "1a731b9ceecf68a7ddfcbe2ea268578c260667fd4ca2a24716c000d0fe173d5a",
+        "preview": "441ee36d710600e9781237d9a5289fa63f661c3cba39e5f8f473b08c0158809d",
+        "thumbnail": "3ca03dcdd85bb6852dce6f678f8638c1d3324068cd76d64bdcab41616fa75f0a"
+      },
+      "thumbnail": "previews/micro/mwr/orange_fall.png"
+    },
+    {
+      "id": "micro/ww2/desert",
+      "name": "WWII / Desert replacement",
+      "group": "WWII",
+      "sourceSlot": "desert",
+      "image": "iw4x_camos/micro/ww2/desert",
+      "preview": "iw4x_camos/micro/ww2/menu_desert",
+      "sha256": {
+        "image": "6fb16d419e20cbcd40b227c35bdcdf4415d580d7b4f772178a73c15616ac2121",
+        "preview": "81267b901352100d3e3b9e9f9f3f44dc0ce835a0059f831cd85cc0a121f06cfc",
+        "thumbnail": "c3811b6f4128c09ae7e53b302cffa602100fdcf6382e760ca18239c77627030a"
+      },
+      "thumbnail": "previews/micro/ww2/desert.png"
+    },
+    {
+      "id": "micro/ww2/woodland",
+      "name": "WWII / Woodland replacement",
+      "group": "WWII",
+      "sourceSlot": "woodland",
+      "image": "iw4x_camos/micro/ww2/woodland",
+      "preview": "iw4x_camos/micro/ww2/menu_woodland",
+      "sha256": {
+        "image": "81f4a849c7f3b45ddc3c4803acbe65ccfe16b28d23c73f1cbd60d8b3884d941b",
+        "preview": "c904f51e844f0b11abaea836b4258a2cea7a2ccff4982c5e623191e78b110f46",
+        "thumbnail": "2198c5beb7a36081f5b03edcd2275df2ea24e388d26d8b392611bc521f727a99"
+      },
+      "thumbnail": "previews/micro/ww2/woodland.png"
+    },
+    {
+      "id": "micro/ww2/digital",
+      "name": "WWII / Digital replacement",
+      "group": "WWII",
+      "sourceSlot": "digital",
+      "image": "iw4x_camos/micro/ww2/digital",
+      "preview": "iw4x_camos/micro/ww2/menu_digital",
+      "sha256": {
+        "image": "0e3e312a1d35556444d33c028571cf0ff862f29f32c11b85524e362825398ae0",
+        "preview": "4da3bb747bd3b96782108ff44a4fee7951466ce03bc7ea3750412ff0ac017ab0",
+        "thumbnail": "33079de1dca8eb6d39c241254a5a45ae390083d886f8ab5dcabe17b1107a7862"
+      },
+      "thumbnail": "previews/micro/ww2/digital.png"
+    },
+    {
+      "id": "micro/ww2/red_urban",
+      "name": "WWII / Urban replacement",
+      "group": "WWII",
+      "sourceSlot": "red_urban",
+      "image": "iw4x_camos/micro/ww2/red_urban",
+      "preview": "iw4x_camos/micro/ww2/menu_red_urban",
+      "sha256": {
+        "image": "8b1d1825e9b471338574a454dae036952650f6bbf7f64ddca5807e298e26fe9c",
+        "preview": "863d0f04cd405777413f873df0960f86795863ea4f2ac50a12897bdc062b45d6",
+        "thumbnail": "aaae1fee260e5d09ad8915db3e62152264fd2f72d71af8b63a7ef0cc1e2a27f2"
+      },
+      "thumbnail": "previews/micro/ww2/red_urban.png"
+    },
+    {
+      "id": "micro/ww2/blue_tiger",
+      "name": "WWII / Blue Tiger replacement",
+      "group": "WWII",
+      "sourceSlot": "blue_tiger",
+      "image": "iw4x_camos/micro/ww2/blue_tiger",
+      "preview": "iw4x_camos/micro/ww2/menu_blue_tiger",
+      "sha256": {
+        "image": "707b147c3520c35b06f7a228088e5715820096fa5ec02e208f96755c0b97d234",
+        "preview": "dfce39171015964b3b203153029ecad4d52318b7025d5e4435e9c58b2cba6bd0",
+        "thumbnail": "566ca11ecf8ac0cc945ebca9860901b669dd6d3eaa46836efb965febf010c2f3"
+      },
+      "thumbnail": "previews/micro/ww2/blue_tiger.png"
+    },
+    {
+      "id": "micro/ww2/red_tiger",
+      "name": "WWII / Red Tiger replacement",
+      "group": "WWII",
+      "sourceSlot": "red_tiger",
+      "image": "iw4x_camos/micro/ww2/red_tiger",
+      "preview": "iw4x_camos/micro/ww2/menu_red_tiger",
+      "sha256": {
+        "image": "076d48eb6b339e11ca3fcbeab757538f440e9ef267f68fcf0bc7bad1943fcdec",
+        "preview": "0ecd5f4229b2eab4180ccc2c0653c920c5147d2c93c01a0e38f644b5fa51137c",
+        "thumbnail": "87fb41e2e3b7d902c484a2838cfb347c1a6af043666eea278a5efbc4702127d9"
+      },
+      "thumbnail": "previews/micro/ww2/red_tiger.png"
+    },
+    {
+      "id": "micro/ww2/arctic",
+      "name": "WWII / Arctic replacement",
+      "group": "WWII",
+      "sourceSlot": "arctic",
+      "image": "iw4x_camos/micro/ww2/arctic",
+      "preview": "iw4x_camos/micro/ww2/menu_arctic",
+      "sha256": {
+        "image": "cdff3a7e678e750d68c440d2eb67a459ad7e937de4c7d7ab07b0fc86663a281c",
+        "preview": "7deab4ca38a6a6237c9d9f0ca126fd20de2421602e9fc5d0d0446372b2288b1d",
+        "thumbnail": "16e3ebc3884d7004620d12baa15c71df37d31475197e4c66bbbb3a3204cfd52c"
+      },
+      "thumbnail": "previews/micro/ww2/arctic.png"
+    },
+    {
+      "id": "micro/ww2/orange_fall",
+      "name": "WWII / Fall replacement",
+      "group": "WWII",
+      "sourceSlot": "orange_fall",
+      "image": "iw4x_camos/micro/ww2/orange_fall",
+      "preview": "iw4x_camos/micro/ww2/menu_orange_fall",
+      "sha256": {
+        "image": "b211a4dde30c0aa46b970a8147013880e542b209694990f0fa3fcf05c712dc35",
+        "preview": "033d5875b309e3eb46b8c2bd9282d902deb8149496dc0559228935fae3266ae7",
+        "thumbnail": "de6536b4b07002667354a709b5f6a0b5d43ff81c05e0bba544019cd4f3b1123b"
+      },
+      "thumbnail": "previews/micro/ww2/orange_fall.png"
+    }
+  ]
+}
