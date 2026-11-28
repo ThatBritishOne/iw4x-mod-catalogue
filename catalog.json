@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "launcher-test",
+      "folder": "launcher_test",
+      "name": "Launcher Test",
+      "version": "1.0.0",
+      "author": "IW4x launcher contributors",
+      "description": "A small private-match test. Displays a confirmation when you spawn, with no gameplay or stat changes.",
+      "instructions": "Enable this mod, press Play, then start a private match and spawn. You should see: Launcher Test is active. Disable it and repeat to confirm the message disappears.",
+      "category": "Private match",
+      "license": "GPL-3.0-or-later",
+      "files": [
+        {
+          "path": "scripts/mp/launcher_test.gsc",
+          "sha256": "b6bb24c9d1a863dda19627060d009da1f0a4380441112d3024a2db6eea690557",
+          "url": "packages/launcher_test/scripts/mp/launcher_test.gsc"
+        },
+        {
+          "path": "README.md",
+          "sha256": "89a7bf21300cb126be61c921cd6bd6f7abd109cfe84e65de09a07f8698e63131",
+          "url": "packages/launcher_test/README.md"
+        }
+      ]
+    }
+  ]
+}

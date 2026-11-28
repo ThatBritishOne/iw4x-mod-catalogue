@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Package hashes describe exact bytes; do not convert these files.
+packages/** -text
